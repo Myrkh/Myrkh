@@ -20,6 +20,7 @@ The founding paper says at each step what is used, what is missing, and what wou
 ## Papers
 
 - Relational Fold Dynamics (2026). Link to come.
+-  [Only equality is inert: what an anonymous meeting reveals about a table of relations](https://doi.org/10.5281/zenodo.25770760) (2026).
 - [Timing and finite resources for autonomous memory](https://doi.org/10.5281/zenodo.23761054) (2026).
 - [Purification and the Structure of Operational Theories](https://doi.org/10.5281/zenodo.23295131) (2026).
 
